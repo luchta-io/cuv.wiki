@@ -20,7 +20,7 @@
 
 本リリース前にalphaバージョンを作成し、プレリリース版をリリースします。
 バージョンを上げるには、状況に応じて以下のコマンドを使い分けます。
-（このコマンドを実行するとpackage.jsonのversionが書き換わり、gitのtagが打たれます）
+（このコマンドを実行するとpackage.jsonのversionが書き換わり、gitにcommitされ、更にtagが打たれます）
 
 * メジャーバージョンのプレリリース
   * `npm version premajor --preid alpha` コマンドでalphaバージョンにします（ex. 1.0.2 -> 2.0.0-alpha.0）

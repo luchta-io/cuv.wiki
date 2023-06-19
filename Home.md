@@ -16,7 +16,7 @@
 * そのアカウントが `@actier-luchta` organization（ https://www.npmjs.com/org/actier-luchta ）にメンバとして登録されていること
 * ローカルで`npm login`を実行し、npmjsアカウントにログインしていること
 
-### プレリリース
+### プレリリースバージョン
 
 本リリース前にalphaバージョンを作成し、プレリリース版をリリースします。
 バージョンを上げるには、状況に応じて以下のコマンドを使い分けます。
@@ -29,7 +29,7 @@
 * alphaバージョンを上げる
   * `npm version prerelease` コマンドでalphaバージョンを上げます（ex. 1.1.0-alpha.0 -> 1.1.0-alpha.1）
 
-### リリース
+### リリースバージョン
 
 alphaバージョンで検証し、安定したと判断できたら、正式版をリリースします。
 alphaを取るには、状況に応じて以下のコマンドを使い分けます。
@@ -41,13 +41,19 @@ alphaを取るには、状況に応じて以下のコマンドを使い分けま
 * パッチバージョンのリリース
   * `npm version patch` コマンドでpatchバージョンを上げます（ex. 1.0.2 -> 1.0.3）
 
-#### npmjsへのリリース手順
+### npmjsへのリリース
 
 1. バージョンを上げるためのブランチを作成します（ex. `git switch -C release/v1.1.0-alpha.0` ）
 2. 1で作ったブランチでバージョンを上げます（ex. `npm version preminor --preid alpha`）
 3. `npm run build` してリリースするライブラリをビルドします
 4. `npm publish` でリリースします
 5. mainブランチに対してPRを出し、mainブランチにマージします
+
+### githubのリリースを作成する
+
+npmjsへリリースし、mainブランチにマージしたら、リリースしたバージョンのtagをgithubのリリースにします
+
+https://github.com/actier-luchta/cuv/releases
 
 ## Tips
 

@@ -69,3 +69,7 @@ npm install ~/Workspace/github.com/luchta-io/jupiter
 ```
 npm uninstall @luchta-io/cuv
 ```
+
+## Change log
+
+* v1.2.0-alpha-8以前のnpmライブラリは https://www.npmjs.com/package/@actier-luchta/cuv にあります

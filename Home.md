@@ -13,7 +13,7 @@
 ### リリース作業の前提
 
 * npmjs( https://www.npmjs.com/ )のアカウントがあること
-* そのアカウントが `@actier-luchta` organization（ https://www.npmjs.com/org/actier-luchta ）にメンバとして登録されていること
+* そのアカウントが `@luchta-io` organization（ https://www.npmjs.com/org/luchta-io ）にメンバとして登録されていること
 * ローカルで`npm login`を実行し、npmjsアカウントにログインしていること
 
 ### プレリリースバージョン
@@ -53,7 +53,7 @@ alphaを取るには、状況に応じて以下のコマンドを使い分けま
 
 npmjsへリリースし、mainブランチにマージしたら、リリースしたバージョンのtagをgithubのリリースにします
 
-https://github.com/actier-luchta/cuv/releases
+https://github.com/luchta-io/cuv/releases
 
 ## Tips
 
@@ -61,11 +61,11 @@ https://github.com/actier-luchta/cuv/releases
 
 ex.
 ```
-npm install ~/Workspace/github.com/actier-luchta/jupiter
+npm install ~/Workspace/github.com/luchta-io/jupiter
 ```
 
 アンインストールする場合はライブラリ名を指定してuninstallします（npmjsからinstallしたものをuninstallするやり方と同じです）
 
 ```
-npm uninstall @actier-luchta/cuv
+npm uninstall @luchta-io/cuv
 ```
